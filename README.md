@@ -7,3 +7,11 @@ The project includes a customer-facing storefront and server-side application lo
 ## Repository structure
 - `client/`: user-facing web application
 - `server/`: backend services
+
+## Screenshots
+
+Original prototype storefront and product collection, captured locally with the repository sample products.
+
+![Dentrain storefront](docs/screenshots/dentrain-home.png)
+
+![Dentrain product collection](docs/screenshots/dentrain-collection.png)
